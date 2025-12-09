@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\crana\\VElevated\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{977F7E65-E691-A648-FDA3-C1F92A5FC146}|VElevated.csproj|c:\\users\\crana\\velevated\\player\\events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{977F7E65-E691-A648-FDA3-C1F92A5FC146}|VElevated.csproj|solutionrelative:player\\events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{977F7E65-E691-A648-FDA3-C1F92A5FC146}|VElevated.csproj|c:\\users\\crana\\velevated\\player\\dealdamagepatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{977F7E65-E691-A648-FDA3-C1F92A5FC146}|VElevated.csproj|solutionrelative:player\\dealdamagepatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{977F7E65-E691-A648-FDA3-C1F92A5FC146}|VElevated.csproj|c:\\users\\crana\\velevated\\plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{977F7E65-E691-A648-FDA3-C1F92A5FC146}|VElevated.csproj|solutionrelative:plugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{977F7E65-E691-A648-FDA3-C1F92A5FC146}|VElevated.csproj|c:\\users\\crana\\velevated\\velevated.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{977F7E65-E691-A648-FDA3-C1F92A5FC146}|VElevated.csproj|solutionrelative:velevated.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{977F7E65-E691-A648-FDA3-C1F92A5FC146}|VElevated.csproj|c:\\users\\crana\\velevated\\commands\\admincommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{977F7E65-E691-A648-FDA3-C1F92A5FC146}|VElevated.csproj|solutionrelative:commands\\admincommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{977F7E65-E691-A648-FDA3-C1F92A5FC146}|VElevated.csproj|c:\\users\\crana\\velevated\\nuget.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{977F7E65-E691-A648-FDA3-C1F92A5FC146}|VElevated.csproj|solutionrelative:nuget.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DealDamagePatch.cs",
+              "DocumentMoniker": "C:\\Users\\crana\\VElevated\\Player\\DealDamagePatch.cs",
+              "RelativeDocumentMoniker": "Player\\DealDamagePatch.cs",
+              "ToolTip": "C:\\Users\\crana\\VElevated\\Player\\DealDamagePatch.cs",
+              "RelativeToolTip": "Player\\DealDamagePatch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T20:08:55.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Events.cs",
+              "DocumentMoniker": "C:\\Users\\crana\\VElevated\\Player\\Events.cs",
+              "RelativeDocumentMoniker": "Player\\Events.cs",
+              "ToolTip": "C:\\Users\\crana\\VElevated\\Player\\Events.cs",
+              "RelativeToolTip": "Player\\Events.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCMAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T00:47:44.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Plugin.cs",
+              "DocumentMoniker": "C:\\Users\\crana\\VElevated\\Plugin.cs",
+              "RelativeDocumentMoniker": "Plugin.cs",
+              "ToolTip": "C:\\Users\\crana\\VElevated\\Plugin.cs",
+              "RelativeToolTip": "Plugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:22:38.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminCommands.cs",
+              "DocumentMoniker": "C:\\Users\\crana\\VElevated\\Commands\\AdminCommands.cs",
+              "RelativeDocumentMoniker": "Commands\\AdminCommands.cs",
+              "ToolTip": "C:\\Users\\crana\\VElevated\\Commands\\AdminCommands.cs",
+              "RelativeToolTip": "Commands\\AdminCommands.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T00:31:32.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "nuget.config",
+              "DocumentMoniker": "C:\\Users\\crana\\VElevated\\nuget.config",
+              "RelativeDocumentMoniker": "nuget.config",
+              "ToolTip": "C:\\Users\\crana\\VElevated\\nuget.config",
+              "RelativeToolTip": "nuget.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-03T21:22:37.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VElevated.csproj",
+              "DocumentMoniker": "C:\\Users\\crana\\VElevated\\VElevated.csproj",
+              "RelativeDocumentMoniker": "VElevated.csproj",
+              "ToolTip": "C:\\Users\\crana\\VElevated\\VElevated.csproj",
+              "RelativeToolTip": "VElevated.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-03T21:22:23.427Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

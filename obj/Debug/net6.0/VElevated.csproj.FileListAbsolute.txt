@@ -1,0 +1,13 @@
+C:\Users\crana\VElevated\bin\Debug\net6.0\VElevated.deps.json
+C:\Users\crana\VElevated\bin\Debug\net6.0\VElevated.dll
+C:\Users\crana\VElevated\bin\Debug\net6.0\VElevated.pdb
+C:\Users\crana\VElevated\obj\Debug\net6.0\VElevated.csproj.AssemblyReference.cache
+C:\Users\crana\VElevated\obj\Debug\net6.0\MyPluginInfo.cs
+C:\Users\crana\VElevated\obj\Debug\net6.0\VElevated.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\crana\VElevated\obj\Debug\net6.0\VElevated.AssemblyInfoInputs.cache
+C:\Users\crana\VElevated\obj\Debug\net6.0\VElevated.AssemblyInfo.cs
+C:\Users\crana\VElevated\obj\Debug\net6.0\VElevated.csproj.CoreCompileInputs.cache
+C:\Users\crana\VElevated\obj\Debug\net6.0\VElevated.dll
+C:\Users\crana\VElevated\obj\Debug\net6.0\refint\VElevated.dll
+C:\Users\crana\VElevated\obj\Debug\net6.0\VElevated.pdb
+C:\Users\crana\VElevated\obj\Debug\net6.0\ref\VElevated.dll
